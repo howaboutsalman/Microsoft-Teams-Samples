@@ -22,7 +22,7 @@
     "msteams-ui-components-react": "^0.8.4",
     "react": "^16.2.0",
     "react-dom": "^16.2.0",
-    "react-router-dom": "^6.4.3",
+    "react-router-dom": "^7.18.7",
     "react-scripts": "^5.0.1",
     "use-resize-observer": "^8.0.0",
     "uuid": "^8.3.2",
